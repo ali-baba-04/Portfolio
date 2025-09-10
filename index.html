@@ -3,102 +3,85 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Pranjal Vyas ka portfolio</title>
+  <title>Vyas ji ka portfolio</title>
   <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
-  <!-- 1. Header / Hero -->
-  <header id="home">
-    <div class="container">
-      <h1>Hi, I'm <span>Pranjal Vyas</span></h1>
-      <p>Second-Year B.Tech CS Student</p>
-      <a href="#contact" class="btn">Get In Touch</a>
-    </div>
-  </header>
+  <!-- Background Ambient Glow -->
+  <div class="ambient-glow"></div>
 
-  <!-- 2. About -->
-  <section id="about">
-    <div class="container">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Portfolio</a>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="section home">
+    <div class="content">
+      <h1>Hello, I'm <span class="highlight">Pranjal Vyas</span></h1>
+      <p>B.Tech 2nd Year | Computer Science & IT | ADYPU</p>
+      <a href="#about" class="btn">Explore My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="content">
       <h2>About Me</h2>
       <p>
-        I'm a second-year Computer Science student from Ajeenkya DY Patil University. I am passionate about building web applications, 
-        learning new technologies and exploring different things. I like to study new topics and fields.
+        I am currently pursuing my B.Tech in Computer Science at ADYPU. 
+        I have a special interest in Machine Learning and Artificial Intelligence.
+        Apart from tech, I like to play guitar and football.
       </p>
       <p>
-        Apart from coding, I love to spend my leisure time playing football and guitar. I am someone who can work in a team and under pressure.
+        When I'm not coding, I love reading, exploring new tech trends, and contributing to open-source.
+      </p>
     </div>
   </section>
 
-  <!-- 3. Skills -->
-  <section id="skills">
-    <div class="container">
-      <h2>Skills</h2>
-      <ul class="skills-list">
-        <li>HTML/CSS</li>
-        <li>Python (Learning)</li>
-        <li>React (Learning)</li>
-        <li>Git & GitHub</li>
+  <!-- Certificates Section -->
+  <section id="certificates" class="section certificates">
+    <div class="content">
+      <h2>Certificates</h2>
+      <ul class="cert-list">
+        <li>Python Programming - Coursera</li>
+        <li>Web Development Bootcamp - Udemy</li>
+        <li>Introduction to Cybersecurity - Cisco</li>
+        <li>Data Structures & Algorithms - HackerRank</li>
+        <!-- Add more as needed -->
       </ul>
     </div>
   </section>
 
-  <!-- 4. Projects -->
-  <section id="projects">
-    <div class="container">
-      <h2>Projects</h2>
-      <div class="projects-grid">
-        <div class="project-card">
-          <h3></h3>
-          <p>A Machine Learning Project made with Python</p>
-          <div class="tech">Tech: HTML, CSS, JS</div>
-          <a href="https://github.com/ali-baba-04" target="_blank">GitHub</a>
-        </div>
-      
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Education -->
-  <section id="education">
-    <div class="container">
-      <h2>Education</h2>
-      <div class="edu-item">
-        <h3>B.Tech in Computer Science</h3>
-        <p><strong>ADYPU</strong> | 2023 – 2027 (Expected)</p>
-        <p>Relevant Coursework: Data Structures, Algorithms, Web Technologies, DBMS</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Certifications -->
-  <section id="certifications">
-    <div class="container">
-      <h2>Certifications</h2>
-      <ul>
-        <li><strong>Java Essentials</strong> – Infosys</li>
-        <li><strong>PArticipation in State Level Hackathons</strong></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 7. Contact -->
-  <section id="contact">
-    <div class="container">
-      <h2>Contact Me</h2>
-      <p>Email: <a href="mailto:pranjal.vyas@adypu.edu.in">pranjal.vyas@adypu.edu.in</a></p>
+  <!-- Connect Section -->
+  <section id="connect" class="section connect">
+    <div class="content">
+      <h2>Connect With Me</h2>
       <div class="social-links">
-        <a href="https://github.com/ali-baba-04" target="_blank">GitHub</a> |
+        <a href="https://github.com/yourusername" target="_blank" class="social">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
       </div>
-      <p>Let's connect and build something awesome!</p>
     </div>
   </section>
 
-  <!-- 8. Footer -->
-  <footer>
-    <div class="container">
-      <p>&copy; 2025 Pranjal. All Rights Reserved.</p>
-    </div>
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> My Portfolio. All rights reserved.</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
